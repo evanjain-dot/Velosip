@@ -1,23 +1,31 @@
 # VeloSip prototype site
 
 ## Run it
-    cd velosip-site
+From the project folder:
+
     python3 -m http.server 8000
+
 Then open http://localhost:8000
 
 ## Edit it
-- `content.js`: all text, flavours, order settings and social links.
+- `content.js`: all text, flavours, WhatsApp number and social links.
 - `styles.css`: colours (CSS variables at the top) and each flavour's colour set.
-- Logo: put the file at `assets/logo.png`, then set `logo: "assets/logo.png"` in `content.js`.
-- Ordering: set `ORDER.number` (country code, digits only). To switch to on-site buying later, set `mode: "website"`, `url` and `label`.
-- A new flavour also needs a `[data-flavour="id"]` colour set in `styles.css`.
+- Logo: replace `assets/logo.png`. The header and footer blend its black background into the page.
+- Ordering: `ORDER.number` is the WhatsApp number (country code, digits only). To switch to on-site buying
+  later, set `mode: "website"` and `url`, and change the button labels.
+- A new flavour also needs a `[data-flavour="id"]` colour set in `styles.css`, fruit images in
+  `assets/fruits/` and a card, chip and progress bar in `index.html`.
 
-`index.html` holds a copy of the text that shows only if scripts fail. If you change wording or add
-flavours in `content.js`, update that copy too.
+`index.html` holds a copy of the text and the WhatsApp links that shows if scripts fail. If you change
+wording or the number in `content.js`, update that copy too.
+
+## Files
+- `js/site.js`: text, WhatsApp links, menu.
+- `js/hero.js`: flavour slides, fruit layers, splash.
+- `assets/fruits/`: PNG originals and the WebP copies the site uses.
 
 ## Needs internet
-GSAP and the two fonts load from public CDNs. Without them the site still shows, with a fallback font
-and no GSAP animations.
+The three fonts load from Google Fonts. Without them the site still shows, with a fallback font.
 
 ## Before publishing
-Fill the placeholders, and test on a real Android phone.
+Test on a real Android phone.

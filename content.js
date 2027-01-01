@@ -1,13 +1,12 @@
 /*
   VeloSip: all text, flavours and order settings.
-  Edit this file and reload the page. Anything written [LIKE THIS] shows as a marked placeholder.
+  Edit this file and reload the page. index.html keeps a copy of the same text for when scripts fail.
 */
 
-const ORDER = { mode: "whatsapp", number: "", message: "Hi, I'm interested in VeloSip.", url: "", label: "Contact on WhatsApp" };
+const ORDER = { mode: "whatsapp", number: "919820318103", message: "Hi, I'm interested in VeloSip.", url: "", label: "Contact on WhatsApp" };
 /*
-  mode "whatsapp": opens https://wa.me/NUMBER?text=MESSAGE  (number with country code, digits only)
-  mode "website" : opens url instead (also change label)
-  If the number (or url) is empty, the button links nowhere and shows CONTENT.order.comingSoon.
+  mode "whatsapp": every order button opens https://wa.me/NUMBER?text=MESSAGE  (number with country code, digits only)
+  mode "website" : order buttons open url instead (also change the labels)
 */
 
 /* Links appear in the footer only when filled in. Use full https:// addresses. */
@@ -17,74 +16,75 @@ const CONTENT = {
   brand: {
     name: "VeloSip",
     city: "Mumbai",
-    logo: "" /* set to "assets/logo.png" once the file is in the assets folder */
+    logo: "assets/logo.png" /* replace the file to change the logo everywhere */
   },
+  announcement: "Functional sports hydration · Pilot stage · Mumbai",
+  notice: "Not launched yet. Message us on WhatsApp about pilot orders.",
   ui: {
     skip: "Skip to content",
+    menu: "Menu",
     inDevelopment: "In development",
     concept: "Concept",
-    chooseFlavour: "Choose a flavour"
+    size: "500 ml",
+    chooseFlavour: "Choose a flavour",
+    nextFlavour: "Next flavour",
+    ask: "Ask on WhatsApp",
+    whatsappLong: "WhatsApp us",
+    whatsappShort: "WhatsApp"
   },
-  order: { comingSoon: "Ordering details coming soon" },
+  nav: { flavours: "Flavours", how: "How it works", where: "Where we are", questions: "Questions" },
   hero: {
-    kicker: "Functional sports hydration",
     line1: "Hydrate.",
     line2: "Refresh.",
     line3: "Perform.",
+    sentence: "Powdered electrolyte hydration in single-serve sachets.",
     see: "See the flavours"
   },
-  what: {
-    title: "What is VeloSip",
-    body: "VeloSip is an early-stage functional sports hydration venture in Mumbai, founded by Siddhanth Eyyanithara. The first product direction is powdered electrolyte hydration in single-serve sachets, for active people. Endurance-fuelling drinks may be explored later.",
-    tagline: "Bold flavours. Smart hydration. Built to perform.",
-    cards: [
-      { title: "Electrolyte powder", text: "The first product direction: electrolyte hydration as a powder." },
-      { title: "Single-serve sachets", text: "One sachet for one serve, mixed into water." },
-      { title: "Bold flavour", text: "The aim: real function with flavour that stands out." }
+  strip: ["Electrolyte powder", "Single-serve sachets", "500 ml per sachet", "Four flavours in development", "Based in Mumbai"],
+  basics: {
+    label: "The basics",
+    title: "One sachet. 500 ml.",
+    numbers: [
+      { value: "1", text: "sachet" },
+      { value: "500", text: "ml of water" },
+      { value: "4", text: "flavours in development" },
+      { value: "3", text: "steps" }
     ]
   },
-  made: {
-    title: "Made for",
-    items: [
-      { title: "Runners", text: "Road, trail and track." },
-      { title: "Cyclists", text: "City loops and long rides." },
-      { title: "Gym-goers", text: "Lifting, classes and circuits." },
-      { title: "Team-sport athletes", text: "Training nights and match days." }
-    ]
-  },
-  lab: {
-    title: "Flavour lab",
-    intro: "Four flavours being explored. Pick one and make a splash."
-  },
-  /* id picks the colour set in styles.css. art: any of cherry, lime, peach, raspberry, guava, pineapple, passion, blueraz, candy */
+  lab: { label: "Flavour lab", title: "Four flavours. Pick yours." },
+  /*
+    id picks the colour set in styles.css.
+    fruit: file names in assets/fruits/ (without .webp). The first one is shown largest.
+  */
   flavours: [
-    { id: "cherry", name: "Cherry Voltage", notes: "Black cherry and sour lime", art: ["cherry", "lime"] },
-    { id: "peach", name: "Peach Popstar", notes: "White peach and raspberry", art: ["peach", "raspberry"] },
-    { id: "tropical", name: "Tropical Static", notes: "Pink guava, pineapple and passionfruit", art: ["guava", "pineapple", "passion"] },
-    { id: "cloud", name: "Cloud Crash", notes: "Blue raspberry and cotton candy", art: ["blueraz", "candy"] }
+    { id: "cherry", name: "Cherry Voltage", notes: "Black cherry + sour lime", fruit: ["black-cherry", "sour-lime"] },
+    { id: "peach", name: "Peach Popstar", notes: "White peach + raspberry", fruit: ["white-peach", "raspberry"] },
+    { id: "tropical", name: "Tropical Static", notes: "Guava + pineapple + passionfruit", fruit: ["pineapple", "pink-guava", "passionfruit"] },
+    { id: "cloud", name: "Cloud Crash", notes: "Blue raspberry + cotton candy", fruit: ["cotton-candy", "blue-raspberry"] }
   ],
   how: {
-    title: "How it works",
+    label: "How it works",
+    title: "Tear. Pour. Sip.",
     steps: [
-      { title: "Tear", text: "Tear open the sachet." },
-      { title: "Pour", text: "Pour it into water." },
-      { title: "Shake and sip", text: "Shake, then sip." }
-    ],
-    water: "[WATER AMOUNT TO BE CONFIRMED]"
+      { text: "Tear open the sachet" },
+      { text: "Pour into 500 ml (16 oz) of water" },
+      { text: "Shake, then sip" }
+    ]
   },
   where: {
-    title: "Where we are",
-    body: "VeloSip is in early research and prototyping. The product is not on sale yet.",
-    items: [
-      { title: "Flavour work" },
-      { title: "Market research" },
-      { title: "Supplier exploration" },
-      { title: "Early prototypes" }
-    ],
-    quote: "[ONE LINE FROM SIDDHANTH]"
+    label: "Where we are",
+    line: "Right now, VeloSip is in the early R&D and kitchen-lab trial stage in Mumbai—dialing in our four pilot flavors and sourcing food-grade ingredients before we launch.",
+    stages: ["Flavour work", "Market research", "Supplier exploration", "Early prototypes"]
   },
-  contact: {
-    title: "Talk to VeloSip",
-    body: "Questions or interest? Say hello."
-  }
+  questions: {
+    title: "Questions.",
+    items: [
+      { q: "What is VeloSip?", a: "VeloSip is an early-stage functional sports hydration venture in Mumbai, founded by Siddhanth Eyyanithara. The first product direction is powdered electrolyte hydration in single-serve sachets, for active people." },
+      { q: "What are the flavours?", a: "Four are in development: Cherry Voltage, Peach Popstar, Tropical Static and Cloud Crash." },
+      { q: "How much water per sachet?", a: "500 ml (16 oz). Tear open the sachet, pour it into the water, shake, then sip." },
+      { q: "Can I order yet?", a: "Not launched yet. Message us on WhatsApp about pilot orders." }
+    ]
+  },
+  closing: { title: "Hydrate. Refresh. Perform." },
+  footer: { explore: "Explore", about: "About", hello: "Say hello", whatsapp: "WhatsApp" }
 };
