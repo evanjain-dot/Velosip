@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2027-01-02T07:44:40.922Z",
+        "reason": "User asked to add (2027-01-02): browser checks show text inset from block edges; static check does not resolve clamp()/var() padding, and the sachet band is full width by design"
+      },
+      {
+        "rule": "marquee",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2027-01-02T07:44:40.944Z",
+        "reason": "User asked to add (2027-01-02): brief requires a moving fact strip; pauses on hover, static with reduced motion"
+      },
+      {
+        "rule": "radial-halo",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2027-01-02T07:44:40.964Z",
+        "reason": "User asked to add (2027-01-02): brief requires a hero glow in the flavour colour"
+      }
+    ]
+  }
+}
