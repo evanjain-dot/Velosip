@@ -10,7 +10,7 @@ Then open http://localhost:8000
 ## Edit it
 - `content.js`: all text, flavours, WhatsApp number and social links.
 - `styles.css`: colours (CSS variables at the top) and each flavour's colour set.
-- Logo: replace `assets/logo.png`. The header and footer blend its black background into the page.
+- Logo: `assets/logo.png` is the full logo in the footer. The header and the sachet use a text wordmark.
 - Ordering: `ORDER.number` is the WhatsApp number (country code, digits only). To switch to on-site buying
   later, set `mode: "website"` and `url`, and change the button labels.
 - A new flavour also needs a `[data-flavour="id"]` colour set in `styles.css`, fruit images in

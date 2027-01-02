@@ -34,8 +34,8 @@
     the pointer and scroll (near moves most), k: which of the flavour's fruits.
   */
   const SLOTS = [
-    { depth: "near", x: 82, y: 30, s: 40, d: 26, z: 3, k: 0 },
-    { depth: "near", x: 82, y: 76, s: 42, d: 32, z: 3, k: 1 },
+    { depth: "near", x: window.innerWidth >= 900 ? 91 : 84, y: 29, s: 40, d: 26, z: 3, k: 0 },
+    { depth: "near", x: 85, y: 76, s: 42, d: 32, z: 1, k: 1 },
     { depth: "mid", x: 17, y: 70, s: 30, d: 16, z: 1, k: 2 },
     { depth: "mid", x: 17, y: 24, s: 22, d: 12, z: 1, k: 1 },
     { depth: "far", x: 50, y: 11, s: 17, d: 6, z: 0, k: 1 },

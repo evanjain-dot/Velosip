@@ -18,7 +18,7 @@
   <p class="announce" data-t="announcement">Functional sports hydration · Pilot stage · Mumbai</p>
 
   <header class="bar">
-    <a class="brand" href="#top"><img class="logo bar-logo" src="assets/logo.png" width="302" height="204" alt="VeloSip" data-logo></a>
+    <a href="#top" class="wordmark" aria-label="VeloSip, back to top"><span>Velo</span><span>Sip</span></a>
     <nav class="bar-nav" aria-label="Main"><a href="#flavours" data-t="nav.flavours">Flavours</a><a href="#how" data-t="nav.how">How it works</a><a href="#where" data-t="nav.where">Where we are</a></nav>
     <div class="bar-tools">
       <div class="chips" role="group" aria-label="Choose a flavour"><button type="button" class="chip" data-flavour="cherry" data-i="0" aria-pressed="true" aria-label="Cherry Voltage" title="Cherry Voltage"></button><button type="button" class="chip" data-flavour="peach" data-i="1" aria-pressed="false" aria-label="Peach Popstar" title="Peach Popstar"></button><button type="button" class="chip" data-flavour="tropical" data-i="2" aria-pressed="false" aria-label="Tropical Static" title="Tropical Static"></button><button type="button" class="chip" data-flavour="cloud" data-i="3" aria-pressed="false" aria-label="Cloud Crash" title="Cloud Crash"></button></div>
@@ -52,7 +52,7 @@
           <div class="fruit-field"></div>
           <div class="sachet hero-sachet">
             <div class="sachet-pack">
-              <img class="logo sachet-logo" src="assets/logo.png" width="302" height="204" alt="VeloSip" data-logo>
+              <div class="sachet-band"><span class="wordmark"><span>Velo</span><span>Sip</span></span></div>
               <p class="sachet-name" data-sachet-name>Cherry Voltage</p>
               <p class="sachet-meta"><span data-t="ui.concept">Concept</span> · <span data-t="ui.size">500 ml</span></p>
             </div>
@@ -80,31 +80,32 @@
       <div class="wrap">
         <p class="label lime" data-t="lab.label">Flavour lab</p>
         <h2 id="labTitle" data-t="lab.title">Four flavours. Pick yours.</h2>
+        <p class="lab-note" data-t="lab.note">All four flavours are in development.</p>
         <ul class="fcards">
           <li class="fcard" data-flavour="cherry">
-            <div class="fcard-fruit n2" aria-hidden="true"><img class="cf cf0" src="assets/fruits/black-cherry.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/sour-lime.webp" alt="" loading="lazy" decoding="async"></div>
-            <p class="badge" data-t="ui.inDevelopment">In development</p>
+            <div class="fcard-fruit" aria-hidden="true"><img class="cf cf0" src="assets/fruits/black-cherry.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/sour-lime.webp" alt="" loading="lazy" decoding="async"></div>
+            <p class="profile" data-t="flavours.0.tag">Tart &amp; Crisp</p>
             <h3 data-t="flavours.0.name">Cherry Voltage</h3>
             <p class="notes" data-t="flavours.0.notes">Black cherry + sour lime</p>
             <a class="btn btn-dark btn-block" href="https://wa.me/919820318103?text=Hi%2C%20I%27m%20interested%20in%20VeloSip%20Cherry%20Voltage." target="_blank" rel="noopener" data-wa data-wa-flavour="Cherry Voltage" data-t="ui.ask">Ask on WhatsApp</a>
           </li>
           <li class="fcard" data-flavour="peach">
-            <div class="fcard-fruit n2" aria-hidden="true"><img class="cf cf0" src="assets/fruits/white-peach.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/raspberry.webp" alt="" loading="lazy" decoding="async"></div>
-            <p class="badge" data-t="ui.inDevelopment">In development</p>
+            <div class="fcard-fruit" aria-hidden="true"><img class="cf cf0" src="assets/fruits/white-peach.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/raspberry.webp" alt="" loading="lazy" decoding="async"></div>
+            <p class="profile" data-t="flavours.1.tag">Sweet &amp; Bright</p>
             <h3 data-t="flavours.1.name">Peach Popstar</h3>
             <p class="notes" data-t="flavours.1.notes">White peach + raspberry</p>
             <a class="btn btn-dark btn-block" href="https://wa.me/919820318103?text=Hi%2C%20I%27m%20interested%20in%20VeloSip%20Peach%20Popstar." target="_blank" rel="noopener" data-wa data-wa-flavour="Peach Popstar" data-t="ui.ask">Ask on WhatsApp</a>
           </li>
           <li class="fcard" data-flavour="tropical">
-            <div class="fcard-fruit n3" aria-hidden="true"><img class="cf cf0" src="assets/fruits/pineapple.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/pink-guava.webp" alt="" loading="lazy" decoding="async"><img class="cf cf2" src="assets/fruits/passionfruit.webp" alt="" loading="lazy" decoding="async"></div>
-            <p class="badge" data-t="ui.inDevelopment">In development</p>
+            <div class="fcard-fruit" aria-hidden="true"><img class="cf cf0" src="assets/fruits/pineapple.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/pink-guava.webp" alt="" loading="lazy" decoding="async"><img class="cf cf2" src="assets/fruits/passionfruit.webp" alt="" loading="lazy" decoding="async"></div>
+            <p class="profile" data-t="flavours.2.tag">Tropical Punch</p>
             <h3 data-t="flavours.2.name">Tropical Static</h3>
             <p class="notes" data-t="flavours.2.notes">Guava + pineapple + passionfruit</p>
             <a class="btn btn-dark btn-block" href="https://wa.me/919820318103?text=Hi%2C%20I%27m%20interested%20in%20VeloSip%20Tropical%20Static." target="_blank" rel="noopener" data-wa data-wa-flavour="Tropical Static" data-t="ui.ask">Ask on WhatsApp</a>
           </li>
           <li class="fcard" data-flavour="cloud">
-            <div class="fcard-fruit n2" aria-hidden="true"><img class="cf cf0" src="assets/fruits/cotton-candy.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/blue-raspberry.webp" alt="" loading="lazy" decoding="async"></div>
-            <p class="badge" data-t="ui.inDevelopment">In development</p>
+            <div class="fcard-fruit" aria-hidden="true"><img class="cf cf0" src="assets/fruits/cotton-candy.webp" alt="" loading="lazy" decoding="async"><img class="cf cf1" src="assets/fruits/blue-raspberry.webp" alt="" loading="lazy" decoding="async"></div>
+            <p class="profile" data-t="flavours.3.tag">Candy Nostalgia</p>
             <h3 data-t="flavours.3.name">Cloud Crash</h3>
             <p class="notes" data-t="flavours.3.notes">Blue raspberry + cotton candy</p>
             <a class="btn btn-dark btn-block" href="https://wa.me/919820318103?text=Hi%2C%20I%27m%20interested%20in%20VeloSip%20Cloud%20Crash." target="_blank" rel="noopener" data-wa data-wa-flavour="Cloud Crash" data-t="ui.ask">Ask on WhatsApp</a>
@@ -121,20 +122,14 @@
           <li>
             <div class="step-art tear" aria-hidden="true">
               <div class="tear-pack">
-                <div class="sachet tear-top">
-            <div class="sachet-pack">
-              <img class="logo sachet-logo" src="assets/logo.png" width="302" height="204" alt="VeloSip" data-logo>
-              <p class="sachet-name" data-sachet-name>Cherry Voltage</p>
-              <p class="sachet-meta"><span data-t="ui.concept">Concept</span> · <span data-t="ui.size">500 ml</span></p>
-            </div>
-          </div>
                 <div class="sachet tear-body">
-            <div class="sachet-pack">
-              <img class="logo sachet-logo" src="assets/logo.png" width="302" height="204" alt="VeloSip" data-logo>
-              <p class="sachet-name" data-sachet-name>Cherry Voltage</p>
-              <p class="sachet-meta"><span data-t="ui.concept">Concept</span> · <span data-t="ui.size">500 ml</span></p>
-            </div>
-          </div>
+                  <div class="sachet-pack">
+                    <div class="sachet-band"><span class="wordmark"><span>Velo</span><span>Sip</span></span></div>
+                    <p class="sachet-name" data-sachet-name>Cherry Voltage</p>
+                    <p class="sachet-meta"><span data-t="ui.concept">Concept</span> · <span data-t="ui.size">500 ml</span></p>
+                  </div>
+                </div>
+                <div class="tear-strip" aria-hidden="true"></div>
               </div>
             </div>
             <p><b>01</b><span data-t="how.steps.0.text">Tear open the sachet</span></p>
@@ -173,7 +168,7 @@
     <section class="where" id="where" aria-labelledby="whereTitle">
       <div class="where-line">
         <h2 class="label" id="whereTitle" data-t="where.label">Where we are</h2>
-        <p data-t="where.line">Right now, VeloSip is in the early R&amp;D and kitchen-lab trial stage in Mumbai—dialing in our four pilot flavors and sourcing food-grade ingredients before we launch.</p>
+        <p data-t="where.line">Right now, VeloSip is in the early R&amp;D and kitchen-lab trial stage in Mumbai—dialling in our four pilot flavours and sourcing food-grade ingredients before we launch.</p>
       </div>
       <ol class="stages"><li><span class="num">01</span><span data-t="where.stages.0">Flavour work</span></li><li><span class="num">02</span><span data-t="where.stages.1">Market research</span></li><li><span class="num">03</span><span data-t="where.stages.2">Supplier exploration</span></li><li><span class="num">04</span><span data-t="where.stages.3">Early prototypes</span></li></ol>
     </section>
@@ -183,7 +178,7 @@
         <h2 id="faqTitle" data-t="questions.title">Questions.</h2>
         <div>
           <details name="faq"><summary data-t="questions.items.0.q">What is VeloSip?</summary><p data-t="questions.items.0.a">VeloSip is an early-stage functional sports hydration venture in Mumbai, founded by Siddhanth Eyyanithara. The first product direction is powdered electrolyte hydration in single-serve sachets, for active people.</p></details>
-          <details name="faq"><summary data-t="questions.items.1.q">What are the flavours?</summary><p data-t="questions.items.1.a">Four are in development: Cherry Voltage, Peach Popstar, Tropical Static and Cloud Crash.</p></details>
+          <details name="faq"><summary data-t="questions.items.1.q">What are the flavours?</summary><p data-t="questions.items.1.a">Four: Cherry Voltage, Peach Popstar, Tropical Static and Cloud Crash.</p></details>
           <details name="faq"><summary data-t="questions.items.2.q">How much water per sachet?</summary><p data-t="questions.items.2.a">500 ml (16 oz). Tear open the sachet, pour it into the water, shake, then sip.</p></details>
           <details name="faq"><summary data-t="questions.items.3.q">Can I order yet?</summary><p data-t="questions.items.3.a">Not launched yet. Message us on WhatsApp about pilot orders.</p></details>
         </div>
@@ -204,7 +199,7 @@
       <a class="brand" href="#top"><img class="logo foot-logo" src="assets/logo.png" width="302" height="204" alt="VeloSip" data-logo></a>
       <div><p class="label" data-t="footer.explore">Explore</p><a href="#flavours" data-t="nav.flavours">Flavours</a><a href="#how" data-t="nav.how">How it works</a></div>
       <div><p class="label" data-t="footer.about">About</p><a href="#where" data-t="nav.where">Where we are</a><a href="#questions" data-t="nav.questions">Questions</a></div>
-      <div><p class="label" data-t="footer.hello">Say hello</p><a class="" href="https://wa.me/919820318103?text=Hi%2C%20I%27m%20interested%20in%20VeloSip." target="_blank" rel="noopener" data-wa data-t="footer.whatsapp">WhatsApp</a><span data-t="brand.city">Mumbai</span><div id="social" hidden></div></div>
+      <div><p class="label" data-t="footer.hello">Say hello</p><a class="" href="https://wa.me/919820318103?text=Hi%2C%20I%27m%20interested%20in%20VeloSip." target="_blank" rel="noopener" data-wa data-t="footer.whatsapp">WhatsApp</a><a href="https://www.linkedin.com/company/velosip/" target="_blank" rel="noopener noreferrer">Follow the build ↗</a><span data-t="brand.city">Mumbai</span><div id="social" hidden></div></div>
     </div>
   </footer>
 

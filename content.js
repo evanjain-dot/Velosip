@@ -16,7 +16,7 @@ const CONTENT = {
   brand: {
     name: "VeloSip",
     city: "Mumbai",
-    logo: "assets/logo.png" /* replace the file to change the logo everywhere */
+    logo: "assets/logo.png" /* the full logo in the footer; replace the file to change it */
   },
   announcement: "Functional sports hydration · Pilot stage · Mumbai",
   notice: "Not launched yet. Message us on WhatsApp about pilot orders.",
@@ -51,16 +51,17 @@ const CONTENT = {
       { value: "3", text: "steps" }
     ]
   },
-  lab: { label: "Flavour lab", title: "Four flavours. Pick yours." },
+  lab: { label: "Flavour lab", title: "Four flavours. Pick yours.", note: "All four flavours are in development." },
   /*
     id picks the colour set in styles.css.
+    tag: the small flavour-profile label on the card.
     fruit: file names in assets/fruits/ (without .webp). The first one is shown largest.
   */
   flavours: [
-    { id: "cherry", name: "Cherry Voltage", notes: "Black cherry + sour lime", fruit: ["black-cherry", "sour-lime"] },
-    { id: "peach", name: "Peach Popstar", notes: "White peach + raspberry", fruit: ["white-peach", "raspberry"] },
-    { id: "tropical", name: "Tropical Static", notes: "Guava + pineapple + passionfruit", fruit: ["pineapple", "pink-guava", "passionfruit"] },
-    { id: "cloud", name: "Cloud Crash", notes: "Blue raspberry + cotton candy", fruit: ["cotton-candy", "blue-raspberry"] }
+    { id: "cherry", name: "Cherry Voltage", tag: "Tart & Crisp", notes: "Black cherry + sour lime", fruit: ["black-cherry", "sour-lime"] },
+    { id: "peach", name: "Peach Popstar", tag: "Sweet & Bright", notes: "White peach + raspberry", fruit: ["white-peach", "raspberry"] },
+    { id: "tropical", name: "Tropical Static", tag: "Tropical Punch", notes: "Guava + pineapple + passionfruit", fruit: ["pineapple", "pink-guava", "passionfruit"] },
+    { id: "cloud", name: "Cloud Crash", tag: "Candy Nostalgia", notes: "Blue raspberry + cotton candy", fruit: ["cotton-candy", "blue-raspberry"] }
   ],
   how: {
     label: "How it works",
@@ -73,14 +74,14 @@ const CONTENT = {
   },
   where: {
     label: "Where we are",
-    line: "Right now, VeloSip is in the early R&D and kitchen-lab trial stage in Mumbai—dialing in our four pilot flavors and sourcing food-grade ingredients before we launch.",
+    line: "Right now, VeloSip is in the early R&D and kitchen-lab trial stage in Mumbai—dialling in our four pilot flavours and sourcing food-grade ingredients before we launch.",
     stages: ["Flavour work", "Market research", "Supplier exploration", "Early prototypes"]
   },
   questions: {
     title: "Questions.",
     items: [
       { q: "What is VeloSip?", a: "VeloSip is an early-stage functional sports hydration venture in Mumbai, founded by Siddhanth Eyyanithara. The first product direction is powdered electrolyte hydration in single-serve sachets, for active people." },
-      { q: "What are the flavours?", a: "Four are in development: Cherry Voltage, Peach Popstar, Tropical Static and Cloud Crash." },
+      { q: "What are the flavours?", a: "Four: Cherry Voltage, Peach Popstar, Tropical Static and Cloud Crash." },
       { q: "How much water per sachet?", a: "500 ml (16 oz). Tear open the sachet, pour it into the water, shake, then sip." },
       { q: "Can I order yet?", a: "Not launched yet. Message us on WhatsApp about pilot orders." }
     ]
